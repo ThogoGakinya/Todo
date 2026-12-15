@@ -1,0 +1,11 @@
+@MyTodo.API_HostAddress = http://localhost:5160
+
+GET {{MyTodo.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{MyTodo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
