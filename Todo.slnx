@@ -1,8 +1,8 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="src/MyTodo.API/MyTodo.API.csproj" />
-    <Project Path="src/Todo.Application/Todo.Application.csproj" />
-    <Project Path="src/Todo.Domain/Todo.Domain.csproj" />
-    <Project Path="src/Todo.Infrastructure/Todo.Infrastructure.csproj" />
+    <Project Path="src/Application/Todo.Application/Todo.Application.csproj" />
+    <Project Path="src/Domain/Todo.Domain/Todo.Domain.csproj" />
+    <Project Path="src/Infrastructure/Todo.Infrastructure/Todo.Infrastructure.csproj" />
+    <Project Path="src/Presentation/MyTodo.API/MyTodo.API.csproj" />
   </Folder>
 </Solution>
